@@ -1,5 +1,12 @@
 {
   "devDependencies": {
-    "cypress": "^15.18.0"
+    "cypress": "^15.18.0",
+    "cypress-mochawesome-reporter": "^5.0.0"
+  },
+  "scripts": {
+    "test-prod-garage-open": "npx cypress open --config-file cypress.config.js",
+    "test-prod-garage": "cypress run --env ENV=test-prod-garage --spec cypress/e2e/pageObjects/homeWork21/qaAutoWebSite.cy.js",
+    "test-stage-garage-open": "npx cypress open --config-file cypress.config.stage.js --env ENV=test-stage-garage",
+    "test-stage-garage": "cypress run --config-file cypress.config.stage.js --env ENV=test-stage-garage --spec cypress/e2e/pageObjects/homeWork21/qaAutoWebSite.cy.js"
   }
 }
