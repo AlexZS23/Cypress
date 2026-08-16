@@ -47,6 +47,7 @@ class GaragePage {
             .blur();
     }
 
+    //post-condition
     clearGarage() {
         cy.request('GET', '/api/cars').then(({ body }) => {
             body.data.forEach((car) => {
